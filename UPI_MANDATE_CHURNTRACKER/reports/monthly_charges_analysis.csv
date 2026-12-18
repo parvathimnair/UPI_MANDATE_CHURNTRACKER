@@ -1,0 +1,6 @@
+Metric,Value
+Avg MonthlyCharges All,64.76
+Avg MonthlyCharges Churned,74.44
+Avg MonthlyCharges Retained,61.27
+Mann-Whitney U,6003126.0
+P-value,0.0

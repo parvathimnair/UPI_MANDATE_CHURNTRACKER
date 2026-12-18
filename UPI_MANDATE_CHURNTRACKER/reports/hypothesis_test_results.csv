@@ -1,0 +1,9 @@
+Test,Method,Statistic,P_Value,DF,Conclusion
+Contract vs Churn,Chi-square,1184.5965720837926,5.863038300673391e-258,2,Statistically significant
+PaymentMethod vs Churn,Chi-square,648.1423274814,3.6823546520097993e-140,3,Statistically significant
+Tenure: Churned vs Retained,Mann-Whitney U,2515538.0,2.419635517951866e-208,-,Statistically significant
+MonthlyCharges: Churned vs Retained,Mann-Whitney U,6003125.5,3.311627651988585e-54,-,Statistically significant
+InternetService vs Churn,Chi-square,732.3096,0.0,2,Statistically significant
+TechSupport vs Churn,Chi-square,828.1971,0.0,2,Statistically significant
+OnlineSecurity vs Churn,Chi-square,849.999,0.0,2,Statistically significant
+OnlineBackup vs Churn,Chi-square,601.8128,0.0,2,Statistically significant

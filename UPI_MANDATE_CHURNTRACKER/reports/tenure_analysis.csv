@@ -1,0 +1,8 @@
+Metric,Value
+Avg Tenure Churned (months),18.0
+Avg Tenure Retained (months),37.6
+Median Tenure Churned (months),10.0
+Median Tenure Retained (months),38.0
+Mann-Whitney U,2515538.0
+P-value (Mann-Whitney),0.0
+Early Churn (<=9m) among Churned (%),49.4

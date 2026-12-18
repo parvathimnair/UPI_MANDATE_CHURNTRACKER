@@ -1,0 +1,13 @@
+Service_Column,InternetService,Total,Churned,Churn_Rate,TechSupport,OnlineSecurity,OnlineBackup
+InternetService,DSL,2421,459,19.0,,,
+InternetService,Fiber optic,3096,1297,41.9,,,
+InternetService,No,1526,113,7.4,,,
+TechSupport,,3473,1446,41.6,No,,
+TechSupport,,1526,113,7.4,No internet service,,
+TechSupport,,2044,310,15.2,Yes,,
+OnlineSecurity,,3498,1461,41.8,,No,
+OnlineSecurity,,1526,113,7.4,,No internet service,
+OnlineSecurity,,2019,295,14.6,,Yes,
+OnlineBackup,,3088,1233,39.9,,,No
+OnlineBackup,,1526,113,7.4,,,No internet service
+OnlineBackup,,2429,523,21.5,,,Yes
